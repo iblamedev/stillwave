@@ -1,0 +1,13 @@
+{
+  "appId": "com.stillwave.musicplayer",
+  "appName": "Stillwave",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#0c0d10",
+    "allowMixedContent": true
+  }
+}
